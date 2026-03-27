@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elemental Duel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section id="menu-screen" class="screen active">
+        <h1>Elemental Duel</h1>
+        <p class="subtitle">Choose your element and unleash 4 unique magical moves.</p>
+        <div class="element-grid" id="element-grid">
+          <button class="element-card water" data-element="water">Water</button>
+          <button class="element-card earth" data-element="earth">Earth</button>
+          <button class="element-card fire" data-element="fire">Fire</button>
+          <button class="element-card air" data-element="air">Air</button>
+        </div>
+      </section>
+
+      <section id="battle-screen" class="screen">
+        <header class="hud">
+          <div>
+            <h2 id="player-element">Element</h2>
+            <p class="tagline" id="battle-tip">Harness your arcane power.</p>
+          </div>
+          <button id="back-btn" class="back-btn">Change Element</button>
+        </header>
+
+        <div class="arena" id="arena">
+          <div class="character player" id="player">Mage</div>
+          <div class="vs">VS</div>
+          <div class="character enemy" id="enemy">Warden</div>
+
+          <div class="status player-status">
+            <span>Mana</span>
+            <div class="bar"><div id="mana-bar"></div></div>
+          </div>
+          <div class="status enemy-status">
+            <span>Enemy HP</span>
+            <div class="bar"><div id="hp-bar"></div></div>
+          </div>
+        </div>
+
+        <div class="moves" id="moves"></div>
+
+        <p id="combat-log" class="combat-log">Pick a move to start the duel.</p>
+      </section>
+    </main>
+
+    <template id="move-template">
+      <button class="move-btn">
+        <span class="move-name"></span>
+        <span class="move-meta"></span>
+      </button>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
